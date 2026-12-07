@@ -200,7 +200,12 @@
         if (anchor) {
           var target = document.getElementById(anchor);
           if (target) {
-            setTimeout(function () { target.scrollIntoView({ behavior: "smooth", block: "start" }); }, 80);
+            var jump = function () { target.scrollIntoView({ block: "start" }); };
+            setTimeout(jump, 60);
+            // 图片加载会改变布局，加载完再对齐一次
+            $$(".markdown-body img").forEach(function (img) {
+              if (!img.complete) img.addEventListener("load", jump);
+            });
           }
         } else {
           window.scrollTo(0, 0);
@@ -267,7 +272,6 @@
       try {
         var resolved = new URL(src, "https://x.local/" + pageDir + "/").pathname.slice(1);
         img.src = resolved;
-        img.loading = "lazy";
       } catch (e) { /* ignore */ }
     });
 
