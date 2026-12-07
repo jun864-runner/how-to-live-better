@@ -258,6 +258,19 @@
       }
     });
 
+    // 把 Markdown 里的相对图片路径改成站点根目录相对路径
+    // （页面在 content/xx/ 下、站点入口在仓库根目录，直接按 ../ 解析会跑出站点）
+    var pageDir = state.current.split("/").slice(0, -1).join("/");
+    $$(".markdown-body img").forEach(function (img) {
+      var src = img.getAttribute("src") || "";
+      if (!src || /^(https?:|data:|\/|#)/.test(src)) return;
+      try {
+        var resolved = new URL(src, "https://x.local/" + pageDir + "/").pathname.slice(1);
+        img.src = resolved;
+        img.loading = "lazy";
+      } catch (e) { /* ignore */ }
+    });
+
     renderMermaid();
   }
 
