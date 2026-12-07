@@ -1,0 +1,172 @@
+{
+  "groups": [
+    {
+      "title": "开始",
+      "items": [
+        {
+          "title": "导读",
+          "path": "README.md"
+        },
+        {
+          "title": "使用方法",
+          "path": "content/01-overview/01-how-to-use.md"
+        },
+        {
+          "title": "建议速查",
+          "path": "#/tips",
+          "tag": "355"
+        },
+        {
+          "title": "全部笔记",
+          "path": "#/all"
+        }
+      ]
+    },
+    {
+      "title": "先读这三页",
+      "items": [
+        {
+          "title": "证据等级说明",
+          "path": "content/01-overview/02-evidence.md",
+          "tag": "A/B/C"
+        },
+        {
+          "title": "一页纸行动清单",
+          "path": "content/04-tools/01-checklist.md"
+        },
+        {
+          "title": "紧急情况卡",
+          "path": "content/04-tools/02-emergency-card.md"
+        }
+      ]
+    },
+    {
+      "title": "第一部分 · 先保命",
+      "items": [
+        {
+          "title": "1. 不要早死",
+          "path": "content/02-sections/01-safety.md",
+          "tag": "35"
+        },
+        {
+          "title": "2. 不要慢慢死",
+          "path": "content/02-sections/02-health.md",
+          "tag": "40"
+        }
+      ]
+    },
+    {
+      "title": "第二部分 · 精力与时间",
+      "items": [
+        {
+          "title": "3. 不要浪费精力",
+          "path": "content/02-sections/03-energy.md",
+          "tag": "23"
+        },
+        {
+          "title": "4. 不要浪费时间",
+          "path": "content/02-sections/04-time.md",
+          "tag": "17"
+        }
+      ]
+    },
+    {
+      "title": "第三部分 · 钱与法律",
+      "items": [
+        {
+          "title": "5. 不要浪费钱",
+          "path": "content/02-sections/05-money.md",
+          "tag": "36"
+        },
+        {
+          "title": "6. 反面清单",
+          "path": "content/02-sections/06-anti-list.md",
+          "tag": "25"
+        },
+        {
+          "title": "7. 没钱的时候怎么活",
+          "path": "content/02-sections/07-low-income.md",
+          "tag": "21"
+        },
+        {
+          "title": "8. 别把自己搭进去：法律与财产安全",
+          "path": "content/02-sections/08-law-property.md",
+          "tag": "36"
+        },
+        {
+          "title": "9. 普通人容易踩的法律红线",
+          "path": "content/02-sections/09-law-redlines.md",
+          "tag": "23"
+        }
+      ]
+    },
+    {
+      "title": "第四部分 · 人生选择",
+      "items": [
+        {
+          "title": "10. 恋爱和结婚划不划算",
+          "path": "content/02-sections/10-love-marriage.md",
+          "tag": "15"
+        },
+        {
+          "title": "11. 程序员和技术人容易踩的红线",
+          "path": "content/02-sections/11-tech-law.md",
+          "tag": "15"
+        },
+        {
+          "title": "12. 创业与做生意：别把家底赔进去",
+          "path": "content/02-sections/12-startup.md",
+          "tag": "23"
+        }
+      ]
+    },
+    {
+      "title": "第五部分 · 应急与账号",
+      "items": [
+        {
+          "title": "13. 紧急情况：先做什么",
+          "path": "content/02-sections/13-emergency.md",
+          "tag": "38"
+        },
+        {
+          "title": "14. 账号与信息安全",
+          "path": "content/02-sections/14-account-security.md",
+          "tag": "8"
+        }
+      ]
+    },
+    {
+      "title": "主题索引",
+      "items": [
+        {
+          "title": "健康与安全",
+          "path": "content/03-themes/health.md"
+        },
+        {
+          "title": "时间与精力",
+          "path": "content/03-themes/time.md"
+        },
+        {
+          "title": "钱与消费",
+          "path": "content/03-themes/money.md"
+        },
+        {
+          "title": "法律与风险",
+          "path": "content/03-themes/law.md"
+        },
+        {
+          "title": "关系与人生",
+          "path": "content/03-themes/relationships.md"
+        },
+        {
+          "title": "账号与隐私",
+          "path": "content/03-themes/privacy.md"
+        },
+        {
+          "title": "决策避坑",
+          "path": "content/03-themes/decisions.md"
+        }
+      ]
+    }
+  ]
+}

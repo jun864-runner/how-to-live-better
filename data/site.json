@@ -1,0 +1,71 @@
+{
+  "mark": "活",
+  "kicker": "BOOK NOTES · 02",
+  "title": "高性价比人生指南",
+  "subtitle": "HOW TO LIVE BETTER",
+  "description": "用成本、收益、证据等级筛建议：先做便宜且真正有用的事，少踩大坑。",
+  "stats": [
+    "14 章",
+    "355 条建议",
+    "A/B/C 证据等级"
+  ],
+  "hero": {
+    "eyebrow": "拆书实验室 · 第 02 本",
+    "title": "把人生建议，算成一笔账",
+    "lead": "不是所有“应该做”的事都值得做。这里按成本、收益和证据强度，把 14 章生活建议拆成可检索的卡片：先保命，再省钱，最后才是优化。",
+    "meta": [
+      "<strong>14</strong> 章",
+      "<strong>355</strong> 条建议",
+      "<strong>3</strong> 个证据等级",
+      "<strong>7</strong> 个主题索引"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "01 · 先保命",
+      "title": "不要早死",
+      "desc": "安全带、头盔、烟雾报警器、疫苗与筛查：便宜且证据硬的事先做。",
+      "href": "content/02-sections/01-safety.md"
+    },
+    {
+      "kicker": "02 · 省钱",
+      "title": "不要浪费钱",
+      "desc": "订阅、保险、消费陷阱：先把现金流守住，再谈投资。",
+      "href": "content/02-sections/05-money.md"
+    },
+    {
+      "kicker": "03 · 避坑",
+      "title": "反面清单",
+      "desc": "哪些事看起来有用，其实证据不足或不值得？",
+      "href": "content/02-sections/06-anti-list.md"
+    },
+    {
+      "kicker": "04 · 法律",
+      "title": "普通人容易踩的法律红线",
+      "desc": "转发、P 图、AI 造图、担保、借卡：很多风险来自“好心”。",
+      "href": "content/02-sections/09-law-redlines.md"
+    },
+    {
+      "kicker": "05 · 速查",
+      "title": "建议速查",
+      "desc": "按章节、证据等级、关键词筛选全部建议。",
+      "href": "#/tips"
+    },
+    {
+      "kicker": "06 · 工具",
+      "title": "一页纸行动清单",
+      "desc": "今天、本周、每月各做什么：挑 3 条就够。",
+      "href": "content/04-tools/01-checklist.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[先保命] --> B[再守钱]\n  B --> C[避法律坑]\n  C --> D[优化时间与关系]\n  D --> E[复盘]\n  E -.-> A",
+  "explorer": {
+    "kind": "tips",
+    "data": "data/tips.json",
+    "title": "建议速查",
+    "desc": "全部 355 条建议。可按章节、证据等级或关键词筛选，点开卡片看成本、收益、来源与备注。"
+  },
+  "sidebarFoot": "基于当前可解析的第 1–14 节整理<br>仅用于学习与讨论",
+  "footer": "拆书实验室 · 《高性价比人生指南》笔记 ｜ 原书版权归原作者所有 ｜ 内容不构成医疗、法律或投资建议 ｜ <a href=\"#/all\">全部笔记</a>",
+  "homeNote": "当前 PDF 仅覆盖第 1–14 节，共 355 条建议；缺失章节没有用臆测内容补齐。部分条目保留原书的“待核实”标记。"
+}
